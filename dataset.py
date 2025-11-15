@@ -86,5 +86,3 @@ class CIFAR10Dataset(Dataset):
             images = self.transform(images)
         return self.images[idx], self.labels[idx]
 
-pipeline = CIFAR10Pipeline()
-train_loaders, val_loaders = pipeline.run()
