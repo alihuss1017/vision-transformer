@@ -1,0 +1,6 @@
+D: 1024
+img_size: 64
+patch_size: 16
+batch_size: 64
+num_heads: 16
+num_blocks: 12
